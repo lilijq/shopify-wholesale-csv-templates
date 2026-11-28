@@ -1,0 +1,5 @@
+Handle,Title,Body (HTML),Vendor,Product Category,Type,Tags,Published,Option1 Name,Option1 Value,Option2 Name,Option2 Value,Variant SKU,Variant Grams,Variant Inventory Tracker,Variant Inventory Qty,Variant Inventory Policy,Variant Fulfillment Service,Variant Price,Variant Compare At Price,Variant Requires Shipping,Variant Taxable,Image Src,Image Position,Image Alt Text,Status
+nord-suede-runner,Nord Low-Top Suede Runner,"<p>Italian suede upper with Vibram sole.</p>",Nord Footwear,Apparel & Accessories > Shoes,Sneakers,"SS26, Footwear, Wholesale",TRUE,Colorway,Sand/Gum,Size,US 8.0 / EU 41,NF-810-SND-41,780,shopify,6,deny,manual,165.00,195.00,TRUE,TRUE,,1,Nord Low-Top Suede Runner Sand,draft
+nord-suede-runner,,,,,,,,Colorway,Sand/Gum,Size,US 8.5 / EU 41.5,NF-810-SND-415,780,shopify,8,deny,manual,165.00,195.00,TRUE,TRUE,,,,
+nord-suede-runner,,,,,,,,Colorway,Sand/Gum,Size,US 9.0 / EU 42,NF-810-SND-42,780,shopify,10,deny,manual,165.00,195.00,TRUE,TRUE,,,,
+nord-suede-runner,,,,,,,,Colorway,Charcoal,Size,US 9.0 / EU 42,NF-810-CHR-42,780,shopify,10,deny,manual,165.00,195.00,TRUE,TRUE,,,,

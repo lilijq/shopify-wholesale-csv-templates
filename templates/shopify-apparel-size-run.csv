@@ -1,0 +1,6 @@
+Handle,Title,Body (HTML),Vendor,Product Category,Type,Tags,Published,Option1 Name,Option1 Value,Option2 Name,Option2 Value,Variant SKU,Variant Grams,Variant Inventory Tracker,Variant Inventory Qty,Variant Inventory Policy,Variant Fulfillment Service,Variant Price,Variant Compare At Price,Variant Requires Shipping,Variant Taxable,Image Src,Image Position,Image Alt Text,Status
+atelier-merino-cardigan,Merino Ribbed Cardigan,"<p>100% extra-fine merino wool wholesale knit.</p>",Atelier Nord,Apparel & Accessories > Clothing > Outerwear,Knitwear,"AW26, Wholesale, Merino",TRUE,Color,Oatmeal,Size,XS,AN-204-OAT-XS,320,shopify,8,deny,manual,92.99,110.00,TRUE,TRUE,https://assets.usesheetforge.com/demo/an-204-oat.jpg,1,Merino Ribbed Cardigan Oatmeal,draft
+atelier-merino-cardigan,,,,,,,,Color,Oatmeal,Size,S,AN-204-OAT-S,320,shopify,14,deny,manual,92.99,110.00,TRUE,TRUE,,,,
+atelier-merino-cardigan,,,,,,,,Color,Oatmeal,Size,M,AN-204-OAT-M,320,shopify,18,deny,manual,92.99,110.00,TRUE,TRUE,,,,
+atelier-merino-cardigan,,,,,,,,Color,Slate,Size,S,AN-204-SLT-S,320,shopify,10,deny,manual,92.99,110.00,TRUE,TRUE,https://assets.usesheetforge.com/demo/an-204-slt.jpg,2,Merino Ribbed Cardigan Slate,
+atelier-merino-cardigan,,,,,,,,Color,Slate,Size,M,AN-204-SLT-M,320,shopify,16,deny,manual,92.99,110.00,TRUE,TRUE,,,,

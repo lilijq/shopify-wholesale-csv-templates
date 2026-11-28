@@ -1,0 +1,5 @@
+Handle,Title,Body (HTML),Vendor,Product Category,Type,Tags,Published,Option1 Name,Option1 Value,Option2 Name,Option2 Value,Variant SKU,Variant Grams,Variant Inventory Tracker,Variant Inventory Qty,Variant Inventory Policy,Variant Fulfillment Service,Variant Price,Variant Compare At Price,Variant Requires Shipping,Variant Taxable,Image Src,Image Position,Image Alt Text,Status
+solis-box-chain-necklace,Solis Herringbone Box Chain,"<p>Recycled 14k gold vermeil over 925 sterling silver.</p>",Solis Atelier,Apparel & Accessories > Jewelry > Necklaces,Necklaces,"Jewelry, Wholesale, Vermeil",TRUE,Finish,14k Gold Vermeil,Length,16 in,SA-112-GLD-16,18,shopify,15,deny,manual,88.00,110.00,TRUE,TRUE,,1,Solis Herringbone Box Chain Gold,draft
+solis-box-chain-necklace,,,,,,,,Finish,14k Gold Vermeil,Length,18 in,SA-112-GLD-18,20,shopify,20,deny,manual,94.00,118.00,TRUE,TRUE,,,,
+solis-box-chain-necklace,,,,,,,,Finish,Sterling Silver,Length,16 in,SA-112-SLV-16,18,shopify,12,deny,manual,68.00,85.00,TRUE,TRUE,,,,
+solis-box-chain-necklace,,,,,,,,Finish,Sterling Silver,Length,18 in,SA-112-SLV-18,20,shopify,12,deny,manual,74.00,92.00,TRUE,TRUE,,,,
