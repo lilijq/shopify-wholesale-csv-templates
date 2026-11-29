@@ -2,6 +2,8 @@
 
 Clean, zero-error **Shopify** and **WooCommerce** product CSV starter templates designed for apparel, footwear, jewelry, and multi-brand wholesale boutiques onboarding seasonal supplier PDF line sheets.
 
+- **Free Wholesale Margin Calculator & Shopify SKU Matrix CSV Generator:** [usesheetforge.com/tools/wholesale-margin-calculator](https://usesheetforge.com/tools/wholesale-margin-calculator)
+- **20 Vertical & Platform Line-Sheet Templates (Shopify, WooCommerce, Faire, BigCommerce):** [usesheetforge.com/templates](https://usesheetforge.com/templates)
 - **Free Online Shopify CSV Validator (100% in-browser, no login):** [usesheetforge.com/tools/shopify-csv-validator](https://usesheetforge.com/tools/shopify-csv-validator)
 - **Automated PDF Line Sheet to Shopify / WooCommerce CSV Converter (3 pages free):** [usesheetforge.com](https://usesheetforge.com)
 - **Wholesale Catalog Conversion Guides:** [usesheetforge.com/guides](https://usesheetforge.com/guides)
